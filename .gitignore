@@ -1,6 +1,7 @@
 venv/
 .streamlit/secrets.toml
-model/*.pkl
 __pycache__/
 *.pyc
-.env
+.envgit add .
+git commit -m "Add model files"
+git push origin main
