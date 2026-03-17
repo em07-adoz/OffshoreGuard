@@ -25,7 +25,7 @@ def load_models():
 lgb_reg, lgb_clf, scaler = load_models()
 
 # Groq client
-client = Groq(api_key=st.secrets["GROQ_API_KEY"])
+client = Groq(api_key=os.environ.get("GROQ_API_KEY"))
 
 FEATURE_COLS = ['cycle','op_setting_1','op_setting_2','op_setting_3',
                 's2','s3','s4','s7','s8','s9','s11','s12',
